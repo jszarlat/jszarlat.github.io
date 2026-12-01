@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["YOURTEAMID.au.com.xenon.CardScan"],
+        "components": [ { "/": "/card/*" } ]
+      }
+    ]
+  }
+}
