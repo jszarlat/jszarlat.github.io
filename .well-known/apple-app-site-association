@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["R2Z5852474.com.jszarlat.CardScan", "R2Z5852474.au.com.xenon.CardScan"],
+        "appIDs": ["R2Z5852474.com.jszarlat.CardScan"],
         "components": [ { "/": "/card/*" } ]
       }
     ]
