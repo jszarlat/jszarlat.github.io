@@ -7,4 +7,6 @@
 <h1>This link opens a scanned business card in CardScan</h1>
 <p>Open it on the iPhone or iPad where CardScan is installed and the card has synced through iCloud.</p>
 <p>If you're seeing this page on a Mac or PC, or the app didn't open, the card can't be shown here. Card details are private and stored only in the owner's iCloud.</p>
+<p><a id="open" href="cardscan://card/" style="display:inline-block;padding:.7rem 1.2rem;background:#007aff;color:#fff;border-radius:.6rem;text-decoration:none">Open in CardScan</a></p>
+<script>var id=new URLSearchParams(location.search).get('id')||'';document.getElementById('open').href='cardscan://card/'+encodeURIComponent(id);</script>
 </body></html>
